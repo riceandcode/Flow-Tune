@@ -2,7 +2,7 @@
 
 > **Ad-free, floating YouTube Music desktop widget for effortless flow while coding.**
 
-**FlowTune** is a lightweight, frameless, Always-On-Top desktop music player widget for Windows. It floats neatly above your taskbar so you can search, play, and control ad-free music from YouTube Music without ever switching browser tabs or breaking your coding flow.
+**Flow Tune** is a lightweight, frameless, Always-On-Top desktop music player widget for Windows. It floats neatly above your taskbar so you can search, play, and control ad-free music from YouTube Music without ever switching browser tabs or breaking your coding flow.
 
 ---
 
@@ -12,7 +12,7 @@ No complex setup needed:
 
 1. **Clone or Download the Repository:**
    ```bash
-   git clone https://github.com/harishxd/FlowTune.git
+   git clone https://github.com/riceandcode/Flow-Tune.git
    ```
    *(Or click **Code -> Download ZIP** and extract the folder).*
 
@@ -61,6 +61,3 @@ FlowTune/
 
 ---
 
-## 📜 License
-
-MIT License - feel free to customize, learn from, and share!
