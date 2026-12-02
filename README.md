@@ -1,8 +1,8 @@
 # 🌊 FlowTune
 
-> **Ad-free, floating YouTube Music desktop widget for effortless flow while coding.**
+> **Floating desktop music widget for Windows.**
 
-**Flow Tune** is a lightweight, frameless, Always-On-Top desktop music player widget for Windows. It floats neatly above your taskbar so you can search, play, and control ad-free music from YouTube Music without ever switching browser tabs or breaking your coding flow.
+**Flow Tune** is a lightweight, frameless, Always-On-Top desktop music player widget for Windows. It floats neatly above your taskbar so you can search, play, and control music from YouTube Music without ever switching browser tabs or breaking your coding flow.
 
 ---
 
@@ -26,7 +26,6 @@ No complex setup needed:
 
 ## ✨ Features
 
-* **🚫 100% Ad-Free**: Bypasses browser video ad-injection scripts completely by streaming pure, raw audio streams directly from YouTube Music.
 * **📻 Endless Continuous Autoplay ("Radio Queue")**: Automatically queries YouTube Music's Watch Playlist algorithm to pull 20+ related recommended tracks. When one song ends, the next starts seamlessly.
 * **📌 Taskbar Mini-Pill**: Sleek, compact pill (~46px) docked above your taskbar. Floats **Always-On-Top** of VS Code, browsers, and full-screen windows.
 * **🔍 Expand On Click**: Click to glide open the Search bar, interactive Seek Scrubber, Volume slider, and Up Next Radio Queue.
@@ -61,3 +60,6 @@ FlowTune/
 
 ---
 
+## Troubleshooting and limitations
+
+Use `run_debug.bat` to inspect startup and playback errors. Check that the virtual environment is installed and that network access is available. Third-party media services can change without notice; playback is not guaranteed. Use only content you are authorized to access and comply with applicable service terms.
